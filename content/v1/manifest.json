@@ -1,0 +1,21 @@
+{
+  "contentHash": "6f2d8f5577ead3bf9e3cee8f64b7fb72f244482651238954694395aea90808c1",
+  "contentVersion": 131,
+  "files": {
+    "strings.en.json": {
+      "bytes": 1051946,
+      "sha256": "24d02c1713721f349d0dd706236c66b3fa80e325c953f5ed8c04f75039a8151d"
+    },
+    "strings.zh-Hant.json": {
+      "bytes": 919160,
+      "sha256": "4b28316464ac0b2f40f1b8ca93bdc88ae7f6aabf9ffe2d22f0bc0b26dc883b70"
+    },
+    "structure.json": {
+      "bytes": 633243,
+      "sha256": "4d7ed2c2f8e7ba151b9814a42abd47303e607ad6d0abcd08fcb5eecd680319fc"
+    }
+  },
+  "generatedAt": "2026-12-01T12:12:18Z",
+  "minAppVersion": "1.0",
+  "schemaVersion": 1
+}
